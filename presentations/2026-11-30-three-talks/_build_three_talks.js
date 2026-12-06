@@ -1176,11 +1176,16 @@ function buildPark() {
       x: 0.48, y: 2.8, w: 8.6, h: 0.6,
       fontFace: "Calibri", fontSize: 22, color: MUTE, margin: 0,
     });
+    s.addText("github.com/strHeelJack/parallel-parkmaster", {
+      x: 0.48, y: 3.6, w: 9.0, h: 0.4,
+      fontFace: "Calibri", fontSize: 20, color: A, margin: 0,
+      hyperlink: { url: "https://github.com/strHeelJack/parallel-parkmaster" },
+    });
     foot(s, footLabel);
-    s.addNotes("Stop. Look at the room. You want the people from LILUG to be a part of building this game. Parallel park is the first piece. Then the rest of the drive.");
+    s.addNotes("Stop. Look at the room. You want the people from LILUG to be a part of building this game. The repo is github.com/strHeelJack/parallel-parkmaster. Parallel park is the first piece. Then the rest of the drive.");
   }
 
-  const fileName = path.join(__dirname, "PARALLEL-PARK-PROPOSAL.pptx");
+  const fileName = process.env.PARK_OUT || path.join(__dirname, "PARALLEL-PARK-PROPOSAL.pptx");
   return pres.writeFile({ fileName }).then(() => wireParkVideoAutoplay(fileName));
 }
 
