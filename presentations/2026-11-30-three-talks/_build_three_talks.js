@@ -646,8 +646,13 @@ function buildClub() {
       x: 0.48, y: 2.8, w: 8.6, h: 0.6,
       fontFace: "Calibri", fontSize: 22, color: MUTE, margin: 0,
     });
+    s.addText("github.com/strHeelJack/clubclub", {
+      x: 0.48, y: 3.6, w: 9.0, h: 0.4,
+      fontFace: "Calibri", fontSize: 20, color: A, margin: 0,
+      hyperlink: { url: "https://github.com/strHeelJack/clubclub" },
+    });
     foot(s, footLabel);
-    s.addNotes("Stop. Look at the room. You want the people from LILUG to be a part of building Club Club. The prototype is already open in a browser. We build the five parts in order, starting with officers. One Long Island club first.");
+    s.addNotes("Stop. Look at the room. You want the people from LILUG to be a part of building Club Club. The repo is github.com/strHeelJack/clubclub. The prototype is already open in a browser. We build the five parts in order, starting with officers. One Long Island club first.");
   }
 
   return pres.writeFile({
